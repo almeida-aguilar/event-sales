@@ -22,19 +22,19 @@ services:
         value: "-Xmx256m -Xss512k -XX:+UseSerialGC -XX:ActiveProcessorCount=2"
       - key: PGHOST
         fromDatabase:
-          name: event_sales
+          name: eventsales-db
           property: host
       - key: DB_USERNAME
         fromDatabase:
-          name: event_sales
+          name: eventsales-db
           property: user
       - key: DB_PASSWORD
         fromDatabase:
-          name: event_sales
+          name: eventsales-db
           property: password
 databases:
-  - name: event_sales
-    databaseName: event_sales
+  - name: eventsales-db
+    databaseName: eventsales-db
     user: eventsales
     postgresMajorVersion: "16"
     plan: free
